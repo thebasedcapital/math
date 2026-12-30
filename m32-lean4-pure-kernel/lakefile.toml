@@ -1,0 +1,12 @@
+name = "m32_world_record"
+version = "0.1.0"
+defaultTargets = ["Main"]
+
+[[lean_lib]]
+name = "MersenneLLSound"
+
+[[lean_lib]]
+name = "Chunks"
+
+[[lean_lib]]
+name = "Main"

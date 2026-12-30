@@ -1,0 +1,9 @@
+.lake/
+Chunks/
+Main.lean
+gen_m32_chunks
+*.log
+m32_status.txt
+run_m32*.sh
+VerifyM32.lean
+.DS_Store
